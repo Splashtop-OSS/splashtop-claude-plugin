@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "splashtop": {
+      "type": "http",
+      "url": "https://mcp.splashtop.com/mcp",
+      "oauth": {
+        "clientId": "splashtop-open-api-agent"
+      }
+    },
+    "splashtop-eu": {
+      "type": "http",
+      "url": "https://mcp.splashtop.eu/mcp",
+      "oauth": {
+        "clientId": "splashtop-open-api-agent"
+      }
+    },
+    "splashtop-oc": {
+      "type": "http",
+      "url": "https://mcp.splashtop.nr/mcp",
+      "oauth": {
+        "clientId": "splashtop-open-api-agent"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "splashtop",
+  "description": "Splashtop plugins for Claude — read-only access to Splashtop logs through the Splashtop MCP Server.",
+  "owner": {
+    "name": "Splashtop Inc.",
+    "url": "https://www.splashtop.com"
+  },
+  "plugins": [
+    {
+      "name": "splashtop",
+      "source": "./plugins/splashtop",
+      "description": "Read-only access to your Splashtop logs."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "splashtop",
+  "displayName": "Splashtop",
+  "version": "1.0.0",
+  "description": "Read-only access to your Splashtop logs.",
+  "author": {
+    "name": "Splashtop Inc.",
+    "url": "https://www.splashtop.com"
+  },
+  "homepage": "https://github.com/Splashtop-OSS/splashtop-claude-plugin",
+  "repository": "https://github.com/Splashtop-OSS/splashtop-claude-plugin",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://www.splashtop.com/legal/privacy-policy",
+  "keywords": [
+    "splashtop",
+    "remote-access",
+    "remote-support",
+    "audit-logs",
+    "session-logs",
+    "endpoint-monitoring",
+    "endpoint-security"
+  ]
+}
