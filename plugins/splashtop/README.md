@@ -1,8 +1,8 @@
 # Splashtop plugin for Claude
 
-Ask Claude about your Splashtop logs in plain language: team history, remote sessions, endpoint
-alerts, endpoint security, and Service Desk activity. Access is read-only and limited to the logs
-your Splashtop role can view.
+Ask Claude about your Splashtop data in plain language: computers and inventory, members and
+access, patches and vulnerabilities, remote sessions, alerts and endpoint security, update logs,
+and team history. Access is read-only and limited to the data your Splashtop role can view.
 
 Sign in to the server for your region:
 
