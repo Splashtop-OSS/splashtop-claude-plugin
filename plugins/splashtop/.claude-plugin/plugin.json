@@ -1,16 +1,17 @@
 {
   "name": "splashtop",
   "displayName": "Splashtop",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Read-only access to your Splashtop data.",
   "author": {
     "name": "Splashtop Inc.",
     "url": "https://www.splashtop.com"
   },
-  "homepage": "https://github.com/Splashtop-OSS/splashtop-claude-plugin",
+  "homepage": "https://support-splashtopbusiness.splashtop.com/hc/en-us/articles/57460767326619-Integrating-Splashtop-with-AI-Agents-using-MCP",
   "repository": "https://github.com/Splashtop-OSS/splashtop-claude-plugin",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://www.splashtop.com/legal/privacy-policy",
+  "termsOfServiceUrl": "https://www.splashtop.com/legal/terms-of-service",
   "keywords": [
     "splashtop",
     "remote-access",
